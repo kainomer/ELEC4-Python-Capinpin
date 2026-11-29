@@ -1,5 +1,5 @@
 # Name: Capinpin, Patricia R.
-# Section: IV-BSIT -A
+# Section: IV-BSIT-A
 # Activity: P1 - Student Grade Calculator
 # Date: November 18, 2026
 
@@ -76,3 +76,11 @@ while True:
 
     else:
         print("Invalid choice.")
+
+# Ang global variable ay ginagawa sa labas ng kahit anong function, kaya
+# magagamit ito ng buong program. Sa program ko, global ang grades kasi nasa
+# itaas ito at ginagamit ng main menu loop para i-store at ipakita ang results.
+# Ang local variable naman ay nandiyan lang sa loob ng function kung saan ito
+# ginawa. Halimbawa, ang grade at number sa loob ng ask_grade() ay nawawala na
+# pagkatapos mag-return ng function. Ang mga computing function ko ay tumatanggap
+# ng grades bilang parameter imbes na direktang gamitin ang global variable.

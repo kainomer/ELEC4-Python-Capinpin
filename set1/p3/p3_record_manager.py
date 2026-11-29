@@ -73,5 +73,11 @@ while True:
     else:
         print("Invalid choice.")
 
-# TODO: write your own 3-5 sentences: difference between a list and a set,
-# and where you used each one (students list, lowered set).
+        
+# Ang list ay may order, puwedeng may duplicate, at puwedeng i-sort o kunin
+# gamit ang index. Ang set naman ay walang order at hindi tumatanggap ng
+# duplicate, pero napakabilis nitong mag-check kung may laman na. Ginamit ko
+# ang students list para i-store ang mga pangalan, para ma-sort ko nang
+# alphabetical at malagyan ng numero kapag dini-display. Ginamit ko naman ang
+# lowered set para sa lowercase na bersyon ng pangalan, para mabilis malaman
+# kung duplicate at pareho ang turing sa "Juan Cruz" at "juan cruz".
