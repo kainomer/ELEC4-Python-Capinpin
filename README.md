@@ -49,3 +49,45 @@ python set1/p4/p4_exceptions.py
 
 ### P4 - Safe Menu Program
 ![P4](set1/p4/screenshots/p4_value_zero.png)
+
+## Set 2
+
+### How to run (Set 2)
+
+P5 must be run from inside its own folder so that students.txt is saved there:
+
+`cd set2/p5` then `python p5_file_system.py`
+
+P6, P7 and P8:
+
+`python set2/p6/p6_recursion.py`
+
+`python set2/p7/p7_classes.py`
+
+`python set2/p8/p8_inheritance.py`
+
+### P5 - Student Information File System
+Saved records:
+
+![P5 saved](set2/p5/screenshots/p5_saved_records.png)
+
+Records are still there after closing and reopening the program:
+
+![P5 reopened](set2/p5/screenshots/p5_reopened.png)
+
+Search and update:
+
+![P5 search and update](set2/p5/screenshots/p5_search_update.png)
+
+### P6 - Recursion Toolkit
+![P6 factorial](set2/p6/screenshots/p6_factorial.png)
+![P6 fibonacci](set2/p6/screenshots/p6_fibonacci.png)
+![P6 sum](set2/p6/screenshots/p6_sum.png)
+![P6 search found](set2/p6/screenshots/p6_search_found.png)
+![P6 search not found](set2/p6/screenshots/p6_search_notfound.png)
+
+### P7 - Classes and Objects
+![P7](set2/p7/screenshots/p7_output.png)
+
+### P8 - Inheritance and Polymorphism
+![P8](set2/p8/screenshots/p8_output.png)
