@@ -12,10 +12,10 @@
 | P2 | Custom module student_utils used by a separate main program | [set1/p2](set1/p2) |
 | P3 | Student record manager using a list and a set | [set1/p3](set1/p3) |
 | P4 | Safe menu program using try, except, else and finally | [set1/p4](set1/p4) |
-| P5 | Student information file system (Set 2) | set2/p5 |
-| P6 | Recursion toolkit (Set 2) | set2/p6 |
-| P7 | Classes and objects (Set 2) | set2/p7 |
-| P8 | Inheritance and polymorphism (Set 2) | set2/p8 |
+| P5 | Student information file system (Set 2) | [set2/p5](set2/p5) |
+| P6 | Recursion toolkit (Set 2) | [set2/p6](set2/p6) |
+| P7 | Classes and objects (Set 2) | [set2/p7](set2/p7) |
+| P8 | Inheritance and polymorphism (Set 2) | [set2/p8](set2/p8) |
 
 ## How to run
 
